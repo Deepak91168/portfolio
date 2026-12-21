@@ -599,3 +599,10 @@ main:focus { outline: none; }
   .profile-main .hero-actions { margin-top: auto; padding-top: 18px; }
   .now-widget { align-self: start; }
 }
+
+/* Subtle, outlined buttons */
+.button { padding: 8px 15px; gap: 9px; border-radius: 999px; font-size: 13px; font-weight: 550; letter-spacing: 0; }
+.button-dark { background: transparent; color: var(--ink); border: 1px solid var(--line-strong, var(--muted)); }
+.button-dark:hover { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); transform: none; }
+.hero-actions { gap: 18px; }
+@media(max-width:600px) { .button { font-size: 13px; padding: 8px 14px; gap: 9px; } }
