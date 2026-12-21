@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (() => {
+        let theme;
+        try { theme = localStorage.getItem('portfolio-theme'); } catch {}
+        document.documentElement.dataset.theme = ['light', 'dark'].includes(theme) ? theme : 'dark';
+      })();
+    </script>
+    <meta name="theme-color" content="#15191e" />
+    <meta name="description" content="Deepak Singh — MS(R) in Computer Science at IIT Delhi. Studying networks and security, with a focus on VPN traffic detection. Research, projects, and interview experiences." />
+    <meta property="og:title" content="Deepak Singh — Networks & Security" />
+    <meta property="og:description" content="Research, engineering, and notes from an MS(R) student at IIT Delhi." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://deepak91168.github.io/portfolio/" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <title>Deepak Singh — Networks & Security</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

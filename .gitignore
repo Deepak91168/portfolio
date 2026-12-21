@@ -1,3 +1,12 @@
-public/
+node_modules/
+dist/
 resources/
 .hugo_build.lock
+playwright-report/
+test-results/
+
+# Local reference document; public research summaries live in content/projects/.
+MSR_Progress_Dec_end_2026_406.pdf
+
+# Local resume reference; selected details are maintained in src/leadership.js.
+Deepak_Resume.pdf

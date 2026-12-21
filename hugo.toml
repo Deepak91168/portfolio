@@ -21,11 +21,9 @@ theme = "PaperMod"
   Title = "Hi, I'm Deepak"
   Content = """
 
-My research interests lie at the intersection of Networks and Machine Learning, where I explore data-driven approaches to understand and optimize complex systems. I focus on building end-to-end solutions that leverage modern technologies to deliver meaningful, real-world impact.
+I am an MS(Research) student in Computer Science and Engineering at IIT Delhi, advised by Dr. Tarun Mangla and co-advised by Dr. Piyush Kumar Sharma. My primary research is on VPN traffic detection, with a current focus on OpenVPN and commercial VPN traffic.
 
-I place strong emphasis on designing resource efficient systems ensuring that performance, scalability, and practical usability go hand in hand.
-
-> "Never be limited by other people's limited imaginations."
+Previously, I contributed to a video-conferencing monitoring system deployed on the IIT Delhi network. My other interests include scientific computing, open-source development, and applied machine learning.
 
 MS(R) CSE @IIT Delhi (Present) | B.Tech CSE @NIT Hamirpur (2025)
 """
@@ -36,7 +34,7 @@ MS(R) CSE @IIT Delhi (Present) | B.Tech CSE @NIT Hamirpur (2025)
 
 [[params.socialIcons]]
   name = "gmail"
-  url = "mailto:ds9210048@gmail.com"
+  url = "mailto:deepak@cse.iitd.ac.in"
 
 [[params.socialIcons]]
   name = "github"
