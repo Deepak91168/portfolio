@@ -48,7 +48,7 @@ Push to `main` to build and deploy with the existing GitHub Actions Pages config
 
 Vite uses `/portfolio/` as its base. Hash navigation supports direct article links and browser refreshes on GitHub Pages. The build creates redirects for existing Hugo article URLs, `/about/`, `/contact/`, `/posts/`, and `/projects/` so existing links still reach the right content.
 
-The previous Hugo configuration and theme are retained as reference but are no longer needed for the build. Bricolage Grotesque provides the name and headings; Nunito Sans provides body and navigation text. Both fonts are bundled locally through Fontsource with system fallbacks; no API keys or backend are required.
+The old Hugo setup has been removed; the Markdown in `content/` is read directly by the React app. Bricolage Grotesque provides the name and headings; Nunito Sans provides body and navigation text. Both fonts are bundled locally through Fontsource with system fallbacks; no API keys or backend are required.
 
 Institute crests are bundled locally for the education links. Sources: [IIT Delhi](https://home.iitd.ac.in/images/logo-iit.png) and [NIT Hamirpur](https://nith.ac.in/uploads/settings/15808764148265.png).
 
