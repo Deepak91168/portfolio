@@ -106,9 +106,9 @@ a:focus-visible,button:focus-visible { outline: 2px solid var(--accent); outline
 .education-details { min-width: 0; }
 .education-details h3 { font-size: 19px; line-height: 1.45; letter-spacing: -.3px; margin-bottom: 5px; }
 .education-details h3 span { font-size: 12px; color: var(--muted); margin-left: 5px; }
-.degree { font-size: 13px; line-height: 1.8; font-weight: 650; color: var(--ink); }
+.degree { font-size: 13px; line-height: 1.6; font-weight: 650; color: var(--ink); }
 .degree>span { color: var(--text); font-weight: 400; }
-.teaching-detail { font-size: 11px; line-height: 1.85; color: var(--muted); max-width: 640px; margin-top: 10px; }
+.teaching-detail { font-size: 11px; line-height: 1.6; color: var(--muted); max-width: 640px; margin-top: 4px; }
 .teaching-detail strong { color: var(--text); font-weight: 600; }
 .education-location { color: var(--muted); font-size: 11px; margin-top: 6px; }
 .tags { display: flex; flex-wrap: wrap; gap: 7px; }
@@ -267,7 +267,6 @@ main:focus { outline: none; }
   .education-details h3 { font-size: 17px; line-height: 1.5; }
   .institute-logo { width: 46px; height: 46px; margin-top: 2px; }
   .degree { font-size: 12px; }
-  .degree>span { display: block; }
   .teaching-detail { font-size: 11px; }
   .problem-statement p { font-size: 13px; }
   .prose h2,.prose h3 { scroll-margin-top: 85px; }
@@ -476,7 +475,7 @@ main:focus { outline: none; }
 .shortcut-tooltip { position: absolute; z-index: 25; left: 0; top: calc(100% + 5px); border: 1px solid var(--line); border-radius: 6px; background: var(--surface); padding: 7px 10px; font-size: 11px; color: var(--ink); box-shadow: var(--shadow); white-space: nowrap; opacity: 0; pointer-events: none; transform: translateY(-3px); transition: opacity .15s,transform .15s; }
 .shortcut-wrap:hover .shortcut-tooltip,.shortcut-wrap:focus-within .shortcut-tooltip { opacity: 1; transform: translateY(0); }
 .contact .contact-shortcuts { margin: 10px 0 0; }
-.advisor-detail { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 7px; font-size: 12px; line-height: 1.8; color: var(--muted); margin-top: 11px; }
+.advisor-detail { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 7px; font-size: 12px; line-height: 1.6; color: var(--muted); margin-top: 6px; }
 .advisor-detail strong { font-weight: 500; color: var(--text); }
 .advisor-separator { margin: 0 3px; }
 .now-widget { transform: none; }
@@ -496,9 +495,9 @@ main:focus { outline: none; }
   .contact-shortcut { font-size: 13px; }
   .shortcut-tooltip { font-size: 10px; padding: 6px 8px; }
   .shortcut-wrap:nth-of-type(3) .shortcut-tooltip { left: auto; right: 0; }
-  .advisor-detail { font-size: 12px; gap: 2px 5px; }
-  .advisor-separator { display: none; }
-  .advisor-detail span:not(.advisor-separator) { flex-basis: 100%; margin-top: 3px; }
+  .advisor-detail { display: block; font-size: 12px; line-height: 1.7; margin-top: 6px; }
+  .advisor-detail span { margin-right: 5px; }
+  .advisor-separator { display: block; height: 0; font-size: 0; margin: 0; }
   .rotating-title { font-size: 21px; }
   .rotating-detail { font-size: 13px; }
   .now-widget h2 { font-size: 20px; }
