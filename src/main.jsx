@@ -39,7 +39,7 @@ function Header({ route, theme, toggleTheme }) {
   useEffect(() => setOpen(false), [route]);
   return <header className="header"><div className="nav-shell">
     <a className="brand" href="#" aria-label="Deepak Singh home"><span className="wordmark">ds<span>.</span></span><span className="header-name">Deepak Singh</span></a>
-    <nav id="navigation" className={open ? 'open' : ''} aria-label="Main navigation">{[['about','About'],['education','Education'],['projects','Projects'],['writing','Writing'],['contact','Contact']].map(([id,label]) => <a key={id} href={`#${id}`} aria-current={route === id ? 'location' : undefined}>{label}</a>)}</nav>
+    <nav id="navigation" className={open ? 'open' : ''} aria-label="Main navigation">{[['about','About'],['projects','Projects'],['writing','Writing'],['contact','Contact']].map(([id,label]) => <a key={id} href={`#${id}`} aria-current={route === id ? 'location' : undefined}>{label}</a>)}</nav>
     <button className="theme-toggle" onClick={toggleTheme} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`} title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}><Icon name={theme === 'dark' ? 'sun' : 'moon'} /></button>
     <button className="menu-toggle" aria-expanded={open} aria-controls="navigation" onClick={() => setOpen(!open)}>{open ? 'Close −' : 'Menu +'}</button>
   </div></header>;
