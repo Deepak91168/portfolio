@@ -6,7 +6,7 @@ title: "Contact"
 
 Feel free to reach out to me for collaboration, opportunities, or discussions.
 
-- 📧 Email: ds9210048@gmail.com  
+- 📧 Email: deepak@cse.iitd.ac.in
 - 💻 GitHub: https://github.com/Deepak91168  
 - 🔗 LinkedIn: https://www.linkedin.com/in/deepak91168/  
 

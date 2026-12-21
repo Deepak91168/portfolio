@@ -11,10 +11,11 @@ Contributed to stdlib, a scientific computing library, by implementing high-perf
 
 ---
 
-## Motivation
+## Problem
 
-Accurate numerical computation is critical in scientific and engineering applications.  
-The goal was to implement functions with **high precision**, **performance**, and **cross-language compatibility**.
+Scientific computing depends on numerical functions that are accurate, efficient, and consistent across languages. Floating-point edge cases, including overflow, underflow, NaN, and infinities, can produce subtle errors if they are not handled carefully.
+
+The work addressed the implementation and validation of mathematical functions in C and JavaScript, with attention to IEEE-754 behavior, cross-language compatibility, and performance.
 
 ---
 
@@ -24,7 +25,7 @@ C, JavaScript, Node.js
 
 ---
 
-## Work Done
+## My contributions
 
 - Implemented:
   - `exp10f` (base-10 exponential function)
@@ -54,8 +55,8 @@ C, JavaScript, Node.js
 
 ## Links
 
-- https://github.com/stdlib-js/stdlib/pull/7387  (Under Review)
-- https://github.com/stdlib-js/stdlib/pull/7331  (Under Review)
+- https://github.com/stdlib-js/stdlib/pull/7387
+- https://github.com/stdlib-js/stdlib/pull/7331
 - https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3ADeepak91168  
 
 ---

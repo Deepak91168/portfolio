@@ -2,29 +2,14 @@
 title: "About Me"
 ---
 
-I'm a Computer Science & Engineering MS(Research) student at IIT Delhi, working at the intersection of Networks and Machine Learning. My interests lie in building systems that are not just theoretically sound, but also practical, scalable, and efficient.
+I’m an MS (Research) student in Computer Science and Engineering at IIT Delhi, advised by Dr. Tarun Mangla and co-advised by Dr. Piyush Kumar Sharma.
 
-I enjoy solving complex problems—whether it's designing network-level solutions, optimizing low-level implementations.
+My primary research is on VPN traffic detection, with a current focus on OpenVPN and commercial VPN traffic. My work involves network measurement, protocol analysis, and experimental systems built with Retina.
 
-But that’s only part of the story.
+Previously, I contributed to a collaborative monitoring system for video-conferencing applications (Microsoft Teams and Google Meet), which was deployed on the IIT Delhi network in July 2026.
 
-Beyond academics, I enjoy traveling and discovering hidden mountain trails there’s something rewarding about exploring the less-traveled paths. I’m also passionate about sports, which keeps me active and adds a competitive spirit to everything I do.
+I completed my B.Tech in Computer Science and Engineering at NIT Hamirpur in 2025. My other interests include scientific computing, open-source development, and applied machine learning.
 
----
+At NIT Hamirpur, I was involved with ISTE from 2021 to 2024, progressing from Volunteer to Executive Coordinator and then Technical Head, a role I held from May 2023 to May 2024. Alongside ISTE, I served as Hult Prize Campus Director from September 2022 to June 2023.
 
-### 🎓 Education
-
-- **Indian Institute of Technology Delhi (IIT Delhi)**  
-MS(R) in Computer Science and Engineering - *Present*
-
-- **National Institute of Technology Hamirpur (NIT Hamirpur)**  
-B.Tech in Computer Science and Engineering - *2025* 
-
----
-
-### ⚙️ Currently Working On
-
-- Network traffic analysis at IIT Delhi to classify application-level patterns (e.g., Teams, Netflix, streaming services).
-- Applying unsupervised learning for traffic clustering, anomaly detection, and diagnostic insights.
-- Developing an end-to-end dashboard for real-time analysis and visualization.
-
+Beyond research, I enjoy playing the piano, trekking, sports, traveling, and café hopping.

@@ -13,7 +13,7 @@ This project focuses on handling **long-context documents**, **domain-specific l
 
 ---
 
-## Problem Statement
+## Problem
 
 Legal judgments are often lengthy and complex, making them difficult to quickly interpret.  
 The goal was to generate concise, meaningful summaries while preserving legal semantics.
@@ -26,11 +26,11 @@ Python, HuggingFace Transformers, PyTorch, NLP
 
 ---
 
-## System Design
+## My contributions
 
 - **Data Preprocessing**
   - Cleaned and structured raw legal documents  
-  - Converted Data into JSON files to properly map them to there respective Judgement and it's summary as reading and writing such long files was very resource coming on the large scale.
+  - Structured judgment–summary pairs as JSON to make large-scale reading, writing, and preprocessing more manageable.
 
 
 - **Chunk-based Summarization**
