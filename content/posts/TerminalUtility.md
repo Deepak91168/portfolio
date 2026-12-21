@@ -178,7 +178,9 @@ They asked how many AND gates were required:
 
 - 7 AND gates for 8-bit
 - 31 AND gates for 32-bit
-![Image 1](/portfolio/images/1.png)
+
+![Chain of AND gates: every input is 1, and each gate feeds the next, so the bulb lights only if all inputs are 1.](/portfolio/images/circuit-chain.svg)
+
 They seemed satisfied.
 
 ---
@@ -218,7 +220,7 @@ Folloup: Which I was able to answer within seconds
 - Delay = number of levels
 - Answer: 3 ns for 8-bit
 
-![Image 2](/portfolio/images/2.png)
+![Balanced AND tree: pairs of inputs are combined in parallel, so the delay equals the number of levels.](/portfolio/images/circuit-tree.svg)
 
 They were satisfied.
 
