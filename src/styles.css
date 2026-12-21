@@ -591,3 +591,11 @@ main:focus { outline: none; }
 .now-widget>p { margin-bottom: 10px; }
 .now-widget .widget-topics { margin-top: 14px; padding-top: 10px; }
 @media(max-width:600px) { .now-widget { margin-top: 0; } .now-widget .security-sketch svg { max-height: none; } }
+
+/* Keep the action buttons on the card's bottom edge so the left column never leaves a hollow gap. */
+@media(min-width:761px) {
+  .profile { align-items: stretch; }
+  .profile-main { display: flex; flex-direction: column; align-items: flex-start; }
+  .profile-main .hero-actions { margin-top: auto; padding-top: 18px; }
+  .now-widget { align-self: start; }
+}
