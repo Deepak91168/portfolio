@@ -32,7 +32,7 @@ The current research and biography reflect the January–December 2026 MS(R) pro
 
 The header theme toggle supports light and dark modes, defaults to dark mode, and remembers an explicit choice locally. Compact contact shortcuts reveal addresses on hover or keyboard focus; email clicks copy the address. There is no floating rail. Contact links remain inline, and the footer retains a back-to-top button.
 
-Education is a compact timeline. Advisors and the teaching detail sit under IIT Delhi. The MS(R) current CGPA (8.53/10) comes from the progress report; the B.Tech CGPA (8.89/10) was supplied directly by the portfolio owner.
+Education is a compact timeline. Advisors and the teaching detail sit under IIT Delhi. CGPA is intentionally left off the portfolio and belongs on the resume.
 
 Leadership lists only the highest roles (ISTE Technical Head and Hult Prize Campus Director) and their résumé-backed contributions, without a timeline or role progression. Both original PDFs stay local.
 

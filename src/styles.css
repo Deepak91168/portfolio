@@ -108,9 +108,6 @@ a:focus-visible,button:focus-visible { outline: 2px solid var(--accent); outline
 .education-details h3 span { font-size: 12px; color: var(--muted); margin-left: 5px; }
 .degree { font-size: 13px; line-height: 1.8; font-weight: 650; color: var(--ink); }
 .degree>span { color: var(--text); font-weight: 400; }
-.academic-details { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: 11px; color: var(--muted); }
-.cgpa { display: inline-flex; gap: 7px; border: 1px solid var(--line); border-radius: 5px; padding: 3px 8px; background: var(--surface); }
-.cgpa strong { color: var(--accent); font-weight: 650; }
 .teaching-detail { font-size: 11px; line-height: 1.85; color: var(--muted); max-width: 640px; margin-top: 10px; }
 .teaching-detail strong { color: var(--text); font-weight: 600; }
 .education-location { color: var(--muted); font-size: 11px; margin-top: 6px; }
@@ -271,7 +268,6 @@ main:focus { outline: none; }
   .institute-logo { width: 46px; height: 46px; margin-top: 2px; }
   .degree { font-size: 12px; }
   .degree>span { display: block; }
-  .academic-details { gap: 8px; font-size: 10px; margin-top: 8px; }
   .teaching-detail { font-size: 11px; }
   .problem-statement p { font-size: 13px; }
   .prose h2,.prose h3 { scroll-margin-top: 85px; }
@@ -292,7 +288,6 @@ main:focus { outline: none; }
 .section-intro { font-size: 15px; line-height: 1.8; }
 .timeline-date { font-size: 13px; }
 .degree { font-size: 14px; }
-.academic-details { font-size: 12px; }
 .teaching-detail { font-size: 12px; }
 .project-grid { gap: 20px; }
 .project-card { padding: 25px; border-radius: 13px; }
@@ -389,7 +384,6 @@ main:focus { outline: none; }
   .project-card-foot { font-size: 11px; }
   .writing-date { font-size: 12px; }
   .writing-row h3 { font-size: 16px; }
-  .academic-details { font-size: 12px; }
   .teaching-detail { font-size: 12px; }
   .contact>p { font-size: 14px; }
   .article-paper { border: 0; padding: 0; background: transparent; border-radius: 0; }
